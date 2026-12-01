@@ -1,11 +1,14 @@
-const mysteryNumber = Math.floor(Math.random() * 10);
-console.log("Hello World");
-for (let i = 1; i <= 12; i++) {
-    console.log(i * 100);
-    console.log("Your face looks like the back end of a bus");
-}
-if (mysteryNumber === 5) {
-    console.log("Woo!");
-} else {
-    console.log("You lose");
-}
+const gameboard = document.querySlector("#gameborad")
+const infodisplay = document.querySelector("#info)
+const starCells = [ "", "", "","", "", "","", "", "",]
+
+infoDisplay.textContent = "Circle goes first"
+
+function creatBoard() {
+    starCells.forEach((cell, index) => {
+        const cellElement = document.creatElement("div")
+        cellElement.classlist.add("square")
+        gameBoard.append(cellElement)
+    })
+}    
+creatBoard()                      
