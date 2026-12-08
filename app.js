@@ -8,6 +8,9 @@ function creatBoard() {
     starCells.forEach((cell, index) => {
         const cellElement = document.creatElement("div")
         cellElement.classlist.add("square")
+        const circleElement = document.createElement("div")
+        circleElement.classlist.add("cirlce")
+        cellElement.append(circleElement)
         gameBoard.append(cellElement)
     })
 }    
